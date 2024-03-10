@@ -1,19 +1,12 @@
-# Installing JCS
+# Installing a JRE
 
-JCS is releases in 4 formats:
-* a Mac OS App
-* a Windows App
-* a Linux App
-* a Runnable jar file which contains all dependencies
+JCS is build with the Temurin open JDK 21.
+You can either install the JRE only or the JDK. Version 21 is the supported version.
+Example shown here is the JRE on Windows.
 
-# Prerequisites
 Install a [Temurin](https://adoptium.net/temurin/releases/) JRE 21 or JDK 21.
 
-Using the runnable jar:
-Open a command window (shell or cmd)
-run java -jar jcs-xxx.jar.
-
-# First configuration steps
+# First steps
 Here are some screenshots from the Temurin JRE 21 installation on Windows:
 
 ![temurin-jre-01](https://github.com/fransjacobs/model-railway/assets/41232225/a80f6c95-41d9-4b93-926e-a225a019b853)
