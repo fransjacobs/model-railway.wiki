@@ -65,3 +65,30 @@
 2. Make the AppImage executable by running the following command in the terminal:
    ```bash
    chmod +x JCS-Linux.AppImage
+
+***
+Run the AppImage by double-clicking it or executing the following command in the terminal:
+
+bash
+
+    ./JCS-Linux.AppImage
+
+Universal JAR:
+
+    Navigate to the directory where you downloaded JCS.jar.
+    Open a terminal and execute the following command to run JCS:
+
+    bash
+
+    java -jar JCS.jar
+
+### Post-installation Configuration
+
+    Initial Setup:
+        Upon first launch, JCS may prompt you to configure some initial settings such as default directories or hardware settings.
+        Follow the on-screen instructions to complete the initial setup.
+
+    Verify Installation:
+        To ensure JCS is properly installed, navigate through the menus and verify that the software recognizes any connected hardware components.
+
+By following these steps, you should be able to successfully install and run JCS on your system. If you encounter any issues during installation, refer to the Troubleshooting section of this manual or visit the JCS GitHub repository for support.
