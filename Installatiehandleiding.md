@@ -65,3 +65,30 @@
 2. Maak de AppImage uitvoerbaar door de volgende opdracht in de terminal uit te voeren:
    ```bash
    chmod +x JCS-Linux.AppImage
+Voer de AppImage uit door erop te dubbelklikken of door de volgende opdracht in de terminal uit te voeren:
+
+bash
+
+    ./JCS-Linux.AppImage
+
+Universele JAR:
+
+    Navigeer naar de map waar je JCS.jar hebt gedownload.
+    Open een terminal en voer de volgende opdracht uit om JCS te starten:
+
+    bash
+
+    java -jar JCS.jar
+
+***
+
+### Post-installatie Configuratie
+
+    Initiële Setup:
+        Bij de eerste start kan JCS je vragen om enkele initiële instellingen te configureren, zoals standaardmappen of hardware-instellingen.
+        Volg de instructies op het scherm om de initiële setup te voltooien.
+
+    Verifieer Installatie:
+        Om te controleren of JCS correct is geïnstalleerd, navigeer door de menu's en controleer of de software eventuele aangesloten hardwarecomponenten herkent.
+
+Door deze stappen te volgen, zou je JCS succesvol moeten kunnen installeren en uitvoeren op jouw systeem. Als je problemen ondervindt tijdens de installatie, raadpleeg dan de Probleemoplossing sectie van deze handleiding of bezoek de [JCS GitHub repository](https://github.com/fransjacobs/model-railway) voor ondersteuning.
