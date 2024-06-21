@@ -8,7 +8,7 @@ The Guides are in English and in Dutch.
 
 Welkom bij de JCS wiki!
 Op deze plek wordt de werking en gebruik van het JCS Project beschreven.
-The Handleidingen zijn zowel in het Engels als in het Nederlands.
+De Handleidingen zijn zowel in het Engels als in het Nederlands.
 
 
 ***
