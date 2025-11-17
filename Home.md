@@ -1,6 +1,6 @@
 # Welcome to the JCS wiki!
 
-<img width="1524" height="1037" alt="mainscreen" src="https://github.com/user-attachments/assets/1cdacde4-3d1a-4f46-863b-0bc3a177a850" />
+
 
 This is the place where the usage of the JCS Project is documented.
 Guides are the English and Dutch language.
