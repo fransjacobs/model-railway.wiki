@@ -16,8 +16,6 @@ Choose the command station of your layout. Available are:
 * ESU ECoS
 * DCC-EX with HSI-S88
 
-## [Marklin CS 2/3](https://github.com/fransjacobs/model-railway/wiki/Marklin-Central-Station)
-
-## [ESU ECoS](https://github.com/fransjacobs/model-railway/wiki/ESU-ECoS)
-
-## [DCC-EX and HSI-S88](https://github.com/fransjacobs/model-railway/wiki/DCC-EX-HSI-S88)
+### [Marklin CS 2/3](https://github.com/fransjacobs/model-railway/wiki/Marklin-Central-Station)
+### [ESU ECoS](https://github.com/fransjacobs/model-railway/wiki/ESU-ECoS)
+### [DCC-EX and HSI-S88](https://github.com/fransjacobs/model-railway/wiki/DCC-EX-HSI-S88)
