@@ -1,34 +1,31 @@
-# Installing JCS
-
-JCS is releases in 4 formats:
-* a Mac OS App
-* a Windows App
-* a Linux App
-* a Runnable jar file which contains all dependencies
-
-# Prerequisites
-An installed Java Run Time executable.
-JCS is developed using the Temurin Open Jdk
-Some [screenshots](https://github.com/fransjacobs/model-railway/wiki/Installing-a-JRE) of the installation are shown [here:]( https://github.com/fransjacobs/model-railway/wiki/Installing-a-JRE).
-
-***
 # Preparing JCS for the first Run
 
-Before you can use JCS a few settings have to be configured. One of the first thing JCS does is creating a database for all its internal settings. This database is created on the first run when JCS does not see any database file.
-The default file location is **always** $HOME\jcs (or C:\Users\<username> in windows) The Java system variable _**user.home**_ is used to locate this directory.
+Before you can use JCS a few settings have to be configured.
+When JCS start it will check if the is a directory "jcs" in your home directory. If the jcs directory does not exist JCS will create it. Tracks, locomotives, etc JCS uses to run the software are stored in a (embedded) database. This database is created in the "jcs" folder.
 
-Download the released binary file for your OS (Available for Windows, Mac and Linux and as universal runnable jar file).
-Unzip this file in a directory of your choice (I would use the home directory).
-The structure should look like this:
+When the database exist JCS will check if the datamodel needs updating by checking the version number in the version table. If a uldate is necessary JCS will automatically perform the update task.
 
-![unzipped-windows-folder](https://github.com/fransjacobs/model-railway/assets/41232225/5269f5e5-fc76-4d60-97db-13805b6453df)
+# Configure a Command Station 
 
-## First run
-Start the executable jcs (or jcs.exe in Windows).
-On startup s splash screen is shown.
-In the bottom of the splash screen some progress information is displayed
+On the first run JCS will start using a virtual Command Station. The first step is to configure a physical Command Station.
+To configure the Command Station, open the Setting Menu and click on Commands Station.
 
-![jcs-first-start](https://github.com/fransjacobs/model-railway/assets/41232225/b5c9ad3f-6cda-4b74-aa3c-15fa777b42e9)
+![jcs-first-run-commandstations](https://github.com/fransjacobs/model-railway/blob/132-create-release-003/assets/jcs-first-run-commandstations.png)
+
+Choose the command station of your layout. Available are:
+* Virtual
+* Marklin CS 2/3
+* ESU ECoS
+* DCC-EX with HSI-S88
+
+## Marklin CS 2/3 
+
+Choose Marklin Central Station 2/3. JCS can automatically detect the Central Station on the network using mDNS.
+
+![command-station-CS3-pre](https://github.com/fransjacobs/model-railway/blob/132-create-release-003/assets/command-station-CS3.png)
+
+Click on the Discover button to start the discovery process.
+
 
 JCS will ,by default, try to connect to a Marklin Central Station. Don't worry if you do not have one, once JCS has started you can change this. In Windows you will get a security warning, like so:
 
