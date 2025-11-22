@@ -26,7 +26,7 @@ Kies het Command Station dat overeenkomt met jouw modelbaan. Beschikbare
 opties zijn: \* **Virtueel** \* **Märklin CS 2/3** \* **ESU ECoS** \*
 **DCC-EX met HSI-S88**
 
-### [Märklin CS 2/3](https://github.com/fransjacobs/model-railway/wiki/Marklin-Central-Station)
+### [Märklin CS 2/3](https://github.com/fransjacobs/model-railway/wiki/Marklin-Centraal-Station)
 
 ### [ESU ECoS](https://github.com/fransjacobs/model-railway/wiki/ESU-ECoS)
 
@@ -34,6 +34,6 @@ opties zijn: \* **Virtueel** \* **Märklin CS 2/3** \* **ESU ECoS** \*
 
 ### [Locomotieven importeren](https://github.com/fransjacobs/model-railway/wiki/Import-Locomotives)
 
-### [Accessoires importeren](https://github.com/fransjacobs/model-railway/wiki/Import-Accessories)
+### [Accessoires importeren](https://github.com/fransjacobs/model-railway/wiki/Import-Accessoires)
 
 ### Je baan tekenen
