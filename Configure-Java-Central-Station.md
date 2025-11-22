@@ -5,8 +5,6 @@ When JCS start it will check if the is a directory "jcs" in your home directory.
 
 When the database exist JCS will check if the datamodel needs updating by checking the version number in the version table. If a uldate is necessary JCS will automatically perform the update task.
 
-# Configure a Command Station 
-
 On the first run JCS will start using a virtual Command Station. The first step is to configure a physical Command Station.
 To configure the Command Station, open the Setting Menu and click on Commands Station.
 
