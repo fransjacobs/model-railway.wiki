@@ -20,7 +20,7 @@ De eerste stap is het configureren van een **fysiek Command Station**.\
 Om het Command Station te configureren, open je het **Instellingenmenu**
 en klik je op **Command Station**.
 
-![jcs-first-run-commandstations](https://github.com/fransjacobs/model-railway/blob/132-create-release-003/assets/jcs-first-run-commandstations.png)
+![jcs-first-run-commandstations](https://github.com/fransjacobs/model-railway/raw/132-create-release-003/assets/jcs-first-run-commandstations.png)
 
 Kies het Command Station dat overeenkomt met jouw modelbaan. Beschikbare
 opties zijn: \* **Virtueel** \* **Märklin CS 2/3** \* **ESU ECoS** \*
@@ -28,7 +28,7 @@ opties zijn: \* **Virtueel** \* **Märklin CS 2/3** \* **ESU ECoS** \*
 
 ### [Märklin CS 2/3](https://github.com/fransjacobs/model-railway/wiki/Marklin-Centraal-Station)
 
-### [ESU ECoS](https://github.com/fransjacobs/model-railway/wiki/ESU-ECoS)
+### [ESU ECoS](https://github.com/fransjacobs/model-railway/wiki/ESU-ECoS-Centrale)
 
 ### [DCC-EX en HSI-S88](https://github.com/fransjacobs/model-railway/wiki/DCC-EX-HSI-S88)
 
