@@ -32,7 +32,7 @@ opties zijn: \* **Virtueel** \* **Märklin CS 2/3** \* **ESU ECoS** \*
 
 ### [DCC-EX en HSI-S88](https://github.com/fransjacobs/model-railway/wiki/DCC-EX-HSI-S88)
 
-### [Locomotieven importeren](https://github.com/fransjacobs/model-railway/wiki/Import-Locomotives)
+### [Locomotieven importeren](https://github.com/fransjacobs/model-railway/wiki/Import-Locomotieven)
 
 ### [Accessoires importeren](https://github.com/fransjacobs/model-railway/wiki/Import-Accessoires)
 
