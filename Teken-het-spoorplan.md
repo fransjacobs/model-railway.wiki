@@ -93,3 +93,5 @@ locomotief eroverheen te laten rijden.
 
 **OPMERKING**: Configureer **alle sensoren** voordat je begint met het
 configureren van je **blokcomponenten**!
+
+De volgende stap is het instellen van de [blokken](https://github.com/fransjacobs/model-railway/wiki/Configureer-de-blokken).
