@@ -39,5 +39,36 @@ When the Random Wait selection box is selected a Random wait time is used betwee
 
 #### Permissions
 
+Permissions ia a feature to allow or not allow trains in a block to influence the flow of trains during automatic driving.
+
 <img width="410" height="331" alt="block-control-permissions" src="https://github.com/user-attachments/assets/de80f240-3408-4a2b-a472-3cc8771e2540" />
+
+Currently there are 3 Permission types:
+
+* Allow Non Commuters: when the selection box is ticked a non Commuter locomotive is allowed to enter the Block else not allowed.
+* Allow Commuters: when the selection box is ticked a Commuter locomotive is allowed to enter the Block else not allowed.
+* Allow Direction Change: when the selection box is ticked a Commuter locomotive is allowed to change direction else not.
+
+## Routing the Layout
+
+When all Track components are configured the Layout can be routed. The router will calculate the route from one Block to an other.
+To Route the Layout you need to be in Layout Edit mode.
+
+When in Edit mode Click on the Route Button.
+
+<img width="713" height="234" alt="routing-button" src="https://github.com/user-attachments/assets/7b7fc89a-22ec-48c7-a149-8a0a6c697ab4" />
+
+The Routing Dialog will appear:
+
+<img width="1226" height="943" alt="empty-routes-dialog" src="https://github.com/user-attachments/assets/d3b381a8-7b54-4edb-a36f-b04eec07afd4" />
+
+Click again on the Route Button:
+
+<img width="193" height="240" alt="filled-route-dialog" src="https://github.com/user-attachments/assets/5e983a86-2c31-43cb-adfe-3e66c365b14a" />
+
+When you select a route in the Routes Dialog the selected Route will be highlighted in the Layout.
+
+<img width="845" height="718" alt="displayed-routes" src="https://github.com/user-attachments/assets/9c25945b-6f9d-46ca-a1bd-e1453c260848" />
+
+The "from" block has a green background the "to" Block has a purple background.
 
