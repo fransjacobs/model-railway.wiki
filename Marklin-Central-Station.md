@@ -7,6 +7,10 @@ If you run JCS on Windows you might get the following security warning message:
 
 ![jcs-install-Windows-beveiligingsmelding](https://github.com/fransjacobs/model-railway/assets/41232225/b02c2c8f-59d9-4098-b171-0161f8ec856a)
 
+or
+
+<img width="411" height="415" alt="window-firewall" src="https://github.com/user-attachments/assets/b6c3c9ce-209d-4fd3-80db-379018759e95" />
+
 Allow the use of the network.
 
 When you run JCS on Linux it might be necessary to change the firewall to allow the mDNS service.
