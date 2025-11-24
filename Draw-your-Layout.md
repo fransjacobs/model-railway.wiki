@@ -53,3 +53,5 @@ On The Sensor monitor screen Sensor which are once activated are shown. In this 
 <img width="750" height="627" alt="sensor-monitor-with-active-sensor" src="https://github.com/user-attachments/assets/61ba00c3-744c-42ba-a898-e9e8d8784660" />
 
 **NOTICE**: Configure All Sensors before configuring your Block Components!
+
+The next step is to configure the [Block](https://github.com/fransjacobs/model-railway/wiki/Configure-Blocks) components.
