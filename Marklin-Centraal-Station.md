@@ -12,6 +12,10 @@ Wanneer je JCS op **Windows** uitvoert, kun je de volgende
 
 ![jcs-install-Windows-beveiligingsmelding](https://github.com/fransjacobs/model-railway/assets/41232225/b02c2c8f-59d9-4098-b171-0161f8ec856a)
 
+of
+
+<img width="411" height="415" alt="window-firewall" src="https://github.com/user-attachments/assets/78321e6d-e031-4761-bfd8-b63d5e25a896" />
+
 Sta het gebruik van het netwerk toe.
 
 Wanneer je JCS op **Linux** gebruikt, kan het nodig zijn de **firewall**
